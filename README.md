@@ -36,7 +36,5 @@ https://www.pery.tech
 I used GitHub Copilot for code completion and ChatGPT to improve design and help me setup the API for steam, spotify, guestook and creating the photo album.
 fixing a bug that it didnt connect to supabase (STUPID API KEYS)
 
-## Future Plans
-- add a chritsmas theme
 
 Thanks for visiting! :)
