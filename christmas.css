@@ -1,0 +1,12 @@
+.christmas-title {
+    position: relative;
+    display: inline-block;
+}
+
+.santa-hat {
+    position: absolute;
+    width: 70px;
+    height: auto;
+    top: 5px;
+    right: -35px;
+}
